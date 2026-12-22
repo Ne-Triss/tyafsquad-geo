@@ -1,0 +1,41 @@
+name: Geo Lite
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - build.mjs
+      - .github/workflows/geo-lite.yml
+
+permissions:
+  contents: write
+concurrency:
+  group: geo-lite
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Verify source hashes and select categories
+        run: node build.mjs
+      - name: Publish both databases and hashes together
+        run: |
+          set -euo pipefail
+          for name in geosite.dat geoip.dat; do
+            test "$(wc -c < "dist/$name.sha256")" -eq 64
+            echo "$(cat "dist/$name.sha256")  dist/$name" | sha256sum --check
+          done
+          git add -- dist/geoip.dat dist/geosite.dat dist/geoip.dat.sha256 dist/geosite.dat.sha256
+          if git diff --cached --quiet; then
+            echo "No change"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update mobile GeoSite and GeoIP"
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
