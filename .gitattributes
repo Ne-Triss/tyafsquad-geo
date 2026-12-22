@@ -1,0 +1,4 @@
+*.dat binary
+*.sha256 -text
+*.yml text eol=lf
+*.mjs text eol=lf
