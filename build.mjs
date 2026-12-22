@@ -7,15 +7,11 @@ import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 
+import { compare, readVerified, wanted } from './guard.mjs';
 const source = 'runetfreedom/russia-v2ray-rules-dat';
-const wanted = {
-  geosite: ['private','ru-available-only-inside','category-ads-and-telemetry',
-    'youtube','tiktok','telegram','discord','whatsapp','category-ai-!cn','ru-blocked'],
-  geoip: ['private','ru','telegram','ru-blocked']
-};
 const hash = data => createHash('sha256').update(data).digest('hex');
 const curl = (...args) => execFileSync('curl', ['-fsSL','--proto','=https',
-  '--retry','3','--connect-timeout','20','--max-time','180', ...args], {encoding:'utf8'});
+  '--retry','3','--connect-timeout','20','--max-time','180','--max-filesize','167772160', ...args], {encoding:'utf8'});
 
 function extract(data, keys) {
   let pos = 0;
@@ -73,9 +69,9 @@ function extract(data, keys) {
           counts:Object.fromEntries(keys.map(k=>[k,picked.get(k).count]))};
 }
 
-const local=process.argv[2];
+const local=process.argv[2]==='--online' ? undefined : process.argv[2];
 const work=local || mkdtempSync(join(tmpdir(),'geo-lite-'));
-const dest=process.argv[3] || 'dist';
+const dest=process.argv[3] || 'candidate';
 try {
   const sha=(local ? readFileSync(join(work,'rev.txt'),'utf8').trim()
     : JSON.parse(curl('https://api.github.com/repos/'+source+'/commits/release')).sha);
@@ -92,7 +88,7 @@ try {
     assert.equal(sum[0],hash(input),'Checksum mismatch for '+file);
     if(sum[1]) assert.equal(sum[1],file);
     const {bytes,counts}=extract(input,keys);
-    assert(bytes.length<8*1024*1024,'Unexpected file growth: '+file);
+    compare(kind,readVerified('dist',kind),bytes);
     assert.deepEqual(extract(bytes,keys).counts,counts);
     console.log(file,input.length,'->',bytes.length,counts);
     files[file]=bytes;

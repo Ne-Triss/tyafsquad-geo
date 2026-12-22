@@ -1,0 +1,8 @@
+/candidate/
+/xray-test.json
+/node_modules/
+.env
+.env.*
+*.key
+*.pem
+*.log
