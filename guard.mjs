@@ -102,13 +102,7 @@ export function compare(kind,baseline,candidate) {
     const diff=(a,b)=>{let n=0; for(const v of a) if(!b.has(v)) n++;return n};
     assert(diff(g.values,old.values)+diff(old.values,g.values)<=Math.max(2,old.values.size*0.25),
       key+': excessive replacement');
-    // One reviewed transition from f276a7b to upstream f6b7fe9. Both full
-    // GeoIP files must match. Remove this exception immediately after publication.
-    const reviewed=kind==='geoip' && key==='ru'
-      && sha(baseline)==='e0d49951e8fccd1539317b38cdc114f806f7f3008beff8e88f311461a215ec9a'
-      && sha(candidate)==='a9570b3b6940b4334478063a099ccf5239ce3ffa39538dd360dc4c8d4fa29ba9';
-    if(reviewed) console.log('Verified reviewed GeoIP RU transition f276a7b -> f6b7fe9');
-    else assert.deepEqual(g.special,old.special,key+': change in regex, single label or broad network');
+    assert.deepEqual(g.special,old.special,key+': change in regex, single label or broad network');
   }
 }
 
