@@ -38,6 +38,21 @@ test('reject replacing a Telegram route with a default route',()=>{
   const edited=replace(ip,old,Buffer.from('0a04000000001000','hex'));
   assert.throws(()=>compare('geoip',ip,edited),/Unsafe prefix/);
 });
+test('reject a changed broad RU prefix even if its length is permitted',()=>{
+  // Narrow one existing /29 by a single bit, leaving record lengths intact.
+  const start=ip.indexOf(Buffer.from('0a02525512','hex'));
+  const end=ip.indexOf(Buffer.from('0a0854454c454752414d','hex'),start);
+  assert(start>=0 && end>start);
+  const record=Buffer.from('12140a10','hex');
+  for(let pos=start;(pos=ip.indexOf(record,pos))>=0 && pos<end;pos++) {
+    if(ip[pos+20]!==16 || ip[pos+21]!==29) continue;
+    const changed=Buffer.from(ip);
+    changed[pos+21]=30;
+    assert.throws(()=>compare('geoip',ip,changed),/broad network/);
+    return;
+  }
+  assert.fail('Expected a broad IPv6 prefix in RU');
+});
 test('reject a sharp change even if all sentinels survive',()=>{
   // Copy a complete Telegram CIDR three times within a small test baseline.
   const rec=Buffer.from('12080a04959aa0001014','hex');

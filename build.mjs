@@ -4,6 +4,7 @@ import { readFileSync, writeFileSync, mkdirSync, mkdtempSync, rmSync } from 'nod
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { execFileSync } from 'node:child_process';
+import { setTimeout as delay } from 'node:timers/promises';
 import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 
@@ -12,6 +13,29 @@ const source = 'runetfreedom/russia-v2ray-rules-dat';
 const hash = data => createHash('sha256').update(data).digest('hex');
 const curl = (...args) => execFileSync('curl', ['-fsSL','--proto','=https',
   '--retry','3','--connect-timeout','20','--max-time','180','--max-filesize','167772160', ...args], {encoding:'utf8'});
+
+async function releaseCommit() {
+  // Resolve once via Git, without a REST API quota or a token.
+  const url='https://github.com/'+source+'.git';
+  for(let attempt=1; ; attempt++) {
+    let result;
+    try {
+      result=execFileSync('git',['-c','credential.helper=','ls-remote','--refs',
+        '--exit-code',url,'refs/heads/release'],{
+        encoding:'utf8',timeout:30000,maxBuffer:4096,
+        env:{...process.env,GIT_TERMINAL_PROMPT:'0'}
+      });
+    } catch(error) {
+      if(attempt>=3 || error.status===2 || error.code==='ENOENT') throw error;
+      console.warn('Git lookup failed, retrying');
+      await delay(2000*attempt);
+      continue;
+    }
+    const ref=/^([a-f0-9]{40})\trefs\/heads\/release\r?\n?$/.exec(result);
+    assert(ref,'Expected exactly one Git release branch');
+    return ref[1];
+  }
+}
 
 function extract(data, keys) {
   let pos = 0;
@@ -74,7 +98,7 @@ const work=local || mkdtempSync(join(tmpdir(),'geo-lite-'));
 const dest=process.argv[3] || 'candidate';
 try {
   const sha=(local ? readFileSync(join(work,'rev.txt'),'utf8').trim()
-    : JSON.parse(curl('https://api.github.com/repos/'+source+'/commits/release')).sha);
+    : await releaseCommit());
   assert.match(sha,/^[a-f0-9]{40}$/);
   console.log('Upstream',source,sha);
   const files={};
