@@ -8,7 +8,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 
-import { compare, readVerified, wanted } from './guard.mjs';
+import { compare, prepareGeoIP, readVerified, wanted } from './guard.mjs';
 const source = 'runetfreedom/russia-v2ray-rules-dat';
 const hash = data => createHash('sha256').update(data).digest('hex');
 const curl = (...args) => execFileSync('curl', ['-fsSL','--proto','=https',
@@ -111,10 +111,19 @@ try {
     const sum=readFileSync(join(work,file+'.sha256sum'),'utf8').trim().split(/\s+/);
     assert.equal(sum[0],hash(input),'Checksum mismatch for '+file);
     if(sum[1]) assert.equal(sum[1],file);
-    const {bytes,counts}=extract(input,keys);
-    compare(kind,readVerified('dist',kind),bytes);
-    assert.deepEqual(extract(bytes,keys).counts,counts);
-    console.log(file,input.length,'->',bytes.length,counts);
+    const raw=extract(input,keys);
+    const baseline=readVerified('dist',kind);
+    const {bytes,held}=kind==='geoip' ? prepareGeoIP(baseline,raw.bytes) : {bytes:raw.bytes,held:[]};
+    compare(kind,baseline,bytes);
+    const output=extract(bytes,keys);
+    assert.deepEqual(output.bytes,bytes);
+    if(!held.length) assert.deepEqual(output.counts,raw.counts);
+    if(held.length) {
+      console.warn('::warning title=GeoIP RU IPv6::Kept previous coverage for '+held.length+
+        ' IPv6 blocks. See the build log for the list.');
+      console.log('RU IPv6 held:',held.join(', '));
+    }
+    console.log(file,input.length,'->',bytes.length,output.counts);
     files[file]=bytes;
     files[file+'.sha256']=hash(bytes);
   }
