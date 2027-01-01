@@ -116,120 +116,55 @@ applvn.comgrowingio.comchinaciaf.orgeroadvertising.comun
 flurry.comgrowingio.cn	growin.cn
 giocdn.comgio.ren	datayi.cnsentry-cdn.com	sentry.io
 sentry.devgetsentry.commouseflow.comluckyorange.com
-hotjar.comfreshmarketer.comwwads.cnadvapi.joyplus.tvad.12306.cnipinyou.com.cnad.hpplay.cnxy-log.tagtic.cnadvapikj.joyplus.tvshhs-ydd8x2.yjrmss.cnads.wteam.xyzjs-agent.newrelic.comjl3.yjaxa.topa.adtng.comimg-bss.csdn.netads.huan.tvevt.mxplay.comads.huantest.comdecide.mixpanel.comcdn.banclip.comstatic.sensorsdata.cnylog.hiido.comanalytics.umetrip.compbmp.ali213.netclick.ali213.netmlog.hiido.comtm-banners.gamingadult.comhubcloud.com.cnadc.hpplay.cnadeng.hpplay.cnzxid-api.mobileservice.cng1.tagtic.cnstatic.javhd.comad.wang502.comzxid-m.mobileservice.cnads.trafficjunky.netsensors.umetrip.com.cnlogs.chelaile.net.cnatrace.chelaile.net.cnssp.api.tappx.comad.sina.com.cn
-adsad.us.sinaimg.cn
-adsadbox.sina.com.cn
-ads!adimg.mobile.sina.cn
-ads adimg.uve.weibo.com
-adsads.sina.com
-adsalitui.weibo.com
-adsbiz.weibo.com
-ads%click.uve.mobile.sina.cn
-ads click.uve.weibo.com
-ads log.mix.sina.com.cn
-adsmixer.sina.cn
-adsp4p.sina.com.cn
-adsrs.sinajs.cn
-ads
-sa.sina.cn
-ads$sdkclick.mobile.sina.cn
-ads&wapwbclick.mobile.sina.cn
-ads#wbclick.mobile.sina.cn
-ads.beacon.sina.com.cn
+hotjar.comfreshmarketer.comwwads.cnadvapi.joyplus.tvad.12306.cnipinyou.com.cnad.hpplay.cnxy-log.tagtic.cnadvapikj.joyplus.tvshhs-ydd8x2.yjrmss.cnads.wteam.xyzjs-agent.newrelic.comjl3.yjaxa.topa.adtng.comimg-bss.csdn.netads.huan.tvevt.mxplay.comads.huantest.comdecide.mixpanel.comcdn.banclip.comstatic.sensorsdata.cnylog.hiido.comanalytics.umetrip.compbmp.ali213.netclick.ali213.netmlog.hiido.comtm-banners.gamingadult.comhubcloud.com.cnadc.hpplay.cnadeng.hpplay.cnzxid-api.mobileservice.cng1.tagtic.cnstatic.javhd.comad.wang502.comzxid-m.mobileservice.cnads.trafficjunky.netsensors.umetrip.com.cnlogs.chelaile.net.cnatrace.chelaile.net.cnssp.api.tappx.com4api-secure.amplitude.com
 ads
-	telemetry'log.sina.cn
+	telemetry7api-secure.eu.amplitude.com
 ads
-	telemetry(log2.sina.cn
+	telemetry0api-sr.amplitude.com
 ads
-	telemetry/sbeacon.sina.com.cn
+	telemetry3api-sr.eu.amplitude.com
 ads
-	telemetry(slog.sina.cn
+	telemetry-api.amplitude.com
 ads
-	telemetry,slog.sina.com.cn
+	telemetry0api.eu.amplitude.com
 ads
-	telemetry&dt.dbankcloud.ru
-!cn
-adsa.mts.ru
-ads
-obs.mts.ru
-adsad.api.moji.com
-ads
-adsgram.ai
-adsOB^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$
-ads8browser-intake-datadoghq.com
+	telemetry.api2.amplitude.com
 ads
-	telemetry4o207216.ingest.sentry.io
+	telemetry7assistant-api.amplitude.com
 ads
-	telemetry7o207216.ingest.us.sentry.io
+	telemetry:assistant-api.eu.amplitude.com
 ads
-	telemetry3o33249.ingest.sentry.io
+	telemetry-cdn.amplitude.com
 ads
-	telemetry6o33249.ingest.us.sentry.io
+	telemetry0cdn.eu.amplitude.com
 ads
-	telemetry!openai.qualtrics.com
-ads#api-eu.carrotquest.app
-ads"api-eu.carrotquest.io
-ads#api-ru.carrotquest.app
-ads"api-ru.carrotquest.io
-ads'api-secure.carrotquest.app
-ads'api-secure.carrottrack.app
-ads api.carrotquest.app
-adsapi.carrotquest.io
-ads api.carrottrack.app
-adsapi.dashly.app
-ads api.dashlytrack.app
-adsad.cctv.com
-adsclick.gamersky.com
-adsja.gamersky.com
-adsja1.gamersky.com
-adsja2.gamersky.com
-adswmbd.gamersky.com
-adssnapads.com
-ads,crash2.zhihu.com
+	telemetry;engagement-static.amplitude.com
 ads
-	telemetry9zhihu-web-analytics.zhihu.com
+	telemetry>"engagement-static.eu.amplitude.com
 ads
-	telemetry"advertising.apple.com
-ads%api-adservices.apple.com
-adsiadsdk.apple.com
-adsiad.apple.com
-ads	qwapi.com
-ads!ads-api.duolingo.com
-ads6analytics.vpc.duolingo.com
+	telemetry,gs.amplitude.com
 ads
-	telemetry0metrics.duolingo.com
+	telemetry/gs.eu.amplitude.com
 ads
-	telemetry-metrika.kontur.ru
+	telemetry-lab.amplitude.com
 ads
-	telemetry.sentry.kontur.host
+	telemetry0lab.eu.amplitude.com
 ads
-	telemetry
-clarity.ms
-adsmicrosoftads.com
-ads	msads.net
-adsbingads.com
-ads*nelreports.net
+	telemetry6regionconfig.amplitude.com
 ads
-	telemetry6browser.events.data.msn.cn
+	telemetry9regionconfig.eu.amplitude.com
 ads
-	telemetry7browser.events.data.msn.com
+	telemetry7sr-client-cfg.amplitude.com
 ads
-	telemetryyoudaoads.com
-adsa.youdao.com
-ads%admusicpic.music.126.net
-adsads.music.126.net
-ads	g.163.com
-ads!iadmat.nosdn.127.net
-ads$iadmatapk.nosdn.127.net
-ads&iadmusicmat.music.126.net
-ads+iadmusicmatvideo.music.126.net
-ads-analytics.163.com
+	telemetry:sr-client-cfg.eu.amplitude.com
 ads
-	telemetry)crash.163.com
+	telemetryclick.hunantv.com
+adsda.hunantv.com
+adsda.mgtv.com
+adsres.hunantv.com
+ads+log.hunantv.com
 ads
-	telemetry/crashlytics.163.com
-ads
-	telemetry0sentry.music.163.com
+	telemetry.log.v2.hunantv.com
 ads
 	telemetryad-cdn.qingting.fm
 adsad-cdn.qtfm.cn
@@ -238,250 +173,6 @@ clarity.ms
 ad.qtfm.cn
 ads!adlaunch.qingting.fm
 adsadlaunch.qtfm.cn
-ads-sentry.iptv.rt.ru
-ads
-	telemetryads.unitychina.cn
-ads$splash-ads.cdn.unity.cn
-ads%splash-ads.unitychina.cn
-adsunityads.unity.cn
-ads#unityads.unitychina.cn
-ads*logger.qmai.cn
-ads
-	telemetry5tracking.mcdonalds.com.cn
-ads
-	telemetry1trackingprd.hwwt8.com
-ads
-	telemetry4trackserver.shuxinyc.com
-ads
-	telemetryadfox.ru
-adsadfox.yandex.ru
-adsadmetrica.ru
-ads
-ads.yandex
-adsads.yandex.ru
-adsadv.yandex.com
-adsadv.yandex.ru
-adsan.yandex.ru
-adsbs.yandex.ru
-adsclck.yandex.ru
-ads	yads.tech
-adsyango-ads.com
-adsadfstat.yandex.ru
-adsads.yandex.com
-adsads.yango.com
-adsadsdk.yandex.ru
-adsamc.yandex.ru
-adsclck.yandex.com
-adsclck.yandex.net
-adsclck.yango.com
-adsinformer.yandex.ru
-adspixel.yandex.com
-ads$report.ap.yandex-net.ru
-ads1appmetrica.yandex.com
-ads
-	telemetry1appmetrica.yandex.net
-ads
-	telemetry0appmetrica.yandex.ru
-ads
-	telemetry0appmetrica.yango.com
-ads
-	telemetry-counter.yandex.ru
-ads
-	telemetry(mc.yandex.ru
-ads
-	telemetry.metrika.yandex.com
-ads
-	telemetry.metrika.yandex.net
-ads
-	telemetry-metrika.yandex.ru
-ads
-	telemetry(webvisor.com
-ads
-	telemetry(webvisor.org
-ads
-	telemetry-yandex-metrica.ru
-ads
-	telemetry-yandexmetrica.com
-ads
-	telemetry7analytics.mobile.yandex.net
-ads
-	telemetry.log.strm.yandex.ru
-ads
-	telemetry)mc.yandex.com
-ads
-	telemetry)mc.yandex.net
-ads
-	telemetry(mc.yango.com
-ads
-	telemetryad.games.dmm.com
-adsbluekai.com
-adsfout.jp
-adsgmossp-sp.jp
-adsi-mobile.co.jp
-adsim-apps.net
-adsimpact-ad.jp
-ads	ladsp.com
-adsmicroad.co.jp
-ads
-microad.jp
-ads	socdm.com
-ads$ad-channel.diwodiwo.xyz
-ads$ad-display.diwodiwo.xyz
-ads
-neon.click
-adssbermarketing.ru
-adsads.sber.ru
-adsvisor.sberbank.ru
-ads:error-tracking.megamarket.tech
-ads
-	telemetry0metrics.21-school.ru
-ads
-	telemetry/sentry.sberauto.com
-ads
-	telemetry8tracing-http.megamarket.tech
-ads
-	telemetry3clickstream.sberbank.ru
-ads
-	telemetrytencentads.com
-adsad.browser.qq.com
-ads	ad.qq.com
-adsad.qun.qq.com
-adsad.weixin.qq.com
-ads!adfilter.imtt.qq.com
-adsadnet.qq.com
-adsadping.qq.com
-adsadpm.app.qq.com
-adsadsclick.qq.com
-adsadsfile.qq.com
-adsadshmmsg.qq.com
-adsadslvfile.qq.com
-adsadslvseed.qq.com
-ads%adsmind.apdcdn.tc.qq.com
-adsadsqqclick.qq.com
-adsadstestview.qq.com
-adsadsview.qq.com
-adsadsview2.qq.com
-adsadv.app.qq.com
-adsadver.qq.com
-adse.qq.com
-ads
-gdt.qq.com
-ads
-gdtimg.com
-adshq-tracking.qq.com
-adsisdspeed.qq.com
-ads
-mdt.qq.com
-adsmpush.qq.com
-adspgdt.gtimg.cn
-adspingjs.qq.com
-adspmir.3g.qq.com
-adspush.qq.com
-adsqqdata.ab.qq.com
-adstajs.qq.com
-adstcss.qq.com
-adsugdtimg.com
-ads
-wit.qq.com
-ads ad.tencentmusic.com
-ads%adstats.tencentmusic.com
-adstmead.y.qq.com
-adstmeadcomm.y.qq.com
-ads$adbehavior.ximalaya.com
-ads"adse.wsa.ximalaya.com
-adsadse.ximalaya.com
-ads"ads.service.kugou.com
-ads%adserviceretry.kglink.cn
-ads%adserviceretry.kugou.com
-adsinte.sogou.com
-adsinte.sogoucdn.com
-adslu.sogou.com
-adslu.sogoucdn.com
-adspb.i.sogou.com
-adstheta.sogoucdn.com
-adsuranus.sogou.com
-ads"wuliao.epro.sogou.com
-ads-beacon.cdn.qq.com
-ads
-	telemetry)beacon.qq.com
-ads
-	telemetry,beaconcdn.qq.com
-ads
-	telemetry)btrace.qq.com
-ads
-	telemetry(bugly.qq.com
-ads
-	telemetry*log.tbs.qq.com
-ads
-	telemetry-monitor.uu.qq.com
-ads
-	telemetry)mtrace.qq.com
-ads
-	telemetry/report.qqweb.qq.com
-ads
-	telemetry+rmonitor.qq.com
-ads
-	telemetry)sngmta.qq.com
-ads
-	telemetry4tpstelemetry.tencent.com
-ads
-	telemetry(trace.qq.com
-ads
-	telemetry0monitor.music.qq.com
-ads
-	telemetry3report.tencentmusic.com
-ads
-	telemetry)stat.y.qq.com
-ads
-	telemetry2badjs.weixinbridge.com
-ads
-	telemetry8htrace.wetvinfo.com
-!cn
-ads
-	telemetrytdsdk.cpatrk.net
-ads6insights-collector.gog.com
-ads
-	telemetry7log-upload-os.hoyoverse.com
-ads
-	telemetry1log-upload.mihoyo.com
-ads
-	telemetry amazon-adsystem.com
-adsserving-sys.com
-ads+log.hunantv.com
-ads
-	telemetry.log.v2.hunantv.com
-ads
-	telemetryclick.hunantv.com
-adsda.hunantv.com
-adsda.mgtv.com
-adsres.hunantv.com
-adsad.m.iqiyi.com
-adsafp.iqiyi.com
-adsc.uaa.iqiyi.com
-ads cloudpush.iqiyi.com
-adscupid.iqiyi.com
-adsmsg.video.qiyi.com
-ads msg2.video.qiyi.com
-ads#policy.video.iqiyi.com
-ads.ifacelog.iqiyi.com
-ads
-	telemetry,mbdlog.iqiyi.com
-ads
-	telemetryads-twitter.com
-ads ads-api.twitter.com
-ads6o30969.ingest.us.sentry.io
-ads
-	telemetry7analytics.cloud.unity3d.com
-ads
-	telemetry2perf.cloud.unity3d.com
-ads
-	telemetry9perf-events.cloud.unity3d.com
-ads
-	telemetry)config.uca.cloud.unity3d.com
-ads"cdp.cloud.unity3d.com
-ads0#prd-lender.cdp.internal.unity3d.com
-adsiads.unity3d.com
-ads!unityads.unity3d.com
 ads$ads-gate.wildberries.ru
 ads%ads-media.wildberries.ru
 adsads.wildberries.ru
@@ -502,228 +193,28 @@ wit.qq.com
 ads
 	telemetry8web-analytics.wildberries.ru
 ads
-	telemetry2collector.xhamster.com
+	telemetry*stats.avito.ru
 ads
-	telemetrya.alimama.cn
-adsadtrack.quark.cn
-adsfourier.taobao.com
-adsg.click.taobao.com
-ads"marketing.alibaba.com
-ads&nbsdk-baichuan.taobao.com
-ads!tns.simba.taobao.com
-adstrack.lc.quark.cn
-adsaaid.umeng.com
-adsar.umeng.com
-ads#aspect-upush.umeng.com
-adsaudid.umeng.com
-adsccs.umeng.com
-adslog.umtrack.com
-adsnew-aaid.umeng.com
-ads2%new-aaid.umeng.com.gds.alibabadns.com
-adsoc.umeng.com
-adsresolve.umeng.com
-adsutoken.umeng.com
-ads
-w.cnzz.com
-adsz.gds.cnzz.com
-ads ad.api.3g.youku.com
-ads$ad.api.mobile.youku.com
-ads ad.mobile.youku.com
-adsatm.youku.com
-adsems.youku.com
-ads!guanggaoad.youku.com
-ads mobilemsg.youku.com
-adsmsg.youku.com
-adspl.youku.com
-ads yk-ssp.ad.youku.com
-ads ykad-data.youku.com
-adsacjs.aliyun.com
-adsalimama.alicdn.com
-adsatanx.alicdn.com
-adsatanx2.alicdn.com
-ads$baichuan-sdk.alicdn.com
-ads&nbsdk-baichuan.alicdn.com
-adstce.alicdn.com
-ads!optimus-ads.amap.com
-ads	ads.uc.cn
-adsadslot.uc.cn
-ads0adash-c.m.taobao.com
+	telemetry/disney.my.sentry.io
 ads
-	telemetry1adash-c.ut.taobao.com
+	telemetry>"o4504926511693824.ingest.sentry.io
 ads
-	telemetry.adash.m.taobao.com
+	telemetryad.m.iqiyi.com
+adsafp.iqiyi.com
+adsc.uaa.iqiyi.com
+ads cloudpush.iqiyi.com
+adscupid.iqiyi.com
+adsmsg.video.qiyi.com
+ads msg2.video.qiyi.com
+ads#policy.video.iqiyi.com
+ads.ifacelog.iqiyi.com
 ads
-	telemetry0adashbc.m.taobao.com
+	telemetry,mbdlog.iqiyi.com
 ads
-	telemetry1adashbc.ut.taobao.com
-ads
-	telemetry/adashx.m.taobao.com
-ads
-	telemetry3adashx4ae.ut.taobao.com
-ads
-	telemetry2adashx4yt.m.taobao.com
-ads
-	telemetry2adashxgc.ut.taobao.com
-ads
-	telemetry-adsh.m.taobao.com
-ads
-	telemetry0c-adash.m.taobao.com
-ads
-	telemetry2h-adashx.ut.taobao.com
-ads
-	telemetry5h-adashx4yt.ut.taobao.com
-ads
-	telemetry0m-adash.m.taobao.com
-ads
-	telemetry.retcode.taobao.com
-ads
-	telemetry3v6-adashx.ut.taobao.com
-ads
-	telemetry,adashx.ut.ele.me
-ads
-	telemetry.h-adashx.ut.ele.me
-ads
-	telemetry/v6-adashx.ut.ele.me
-ads
-	telemetry4v6-adashx.ut.cainiao.com
-ads
-	telemetry*alog.umeng.com
-ads
-	telemetry/alog.umengcloud.com
-ads
-	telemetry+alogs.umeng.com
-ads
-	telemetry,alogus.umeng.com
-ads
-	telemetry,cnlogs.umeng.com
-ads
-	telemetry1cnlogs.umengcloud.com
-ads
-	telemetry-plbslog.umeng.com
-ads
-	telemetry+ulogs.umeng.com
-ads
-	telemetry0ulogs.umengcloud.com
-ads
-	telemetry/adashx.ut.youku.com
-ads
-	telemetry,e.stat.ykimg.com
-ads
-	telemetry1h-adashx.ut.youku.com
-ads
-	telemetry+lstat.youku.com
-ads
-	telemetry+p-log.ykimg.com
-ads
-	telemetry2passport-log.youku.com
-ads
-	telemetry1s-adashx.ut.youku.com
-ads
-	telemetry*stat.youku.com
-ads
-	telemetry3statis.api.3g.youku.com
-ads
-	telemetry2v6-adashx.ut.youku.com
-ads
-	telemetry?#adash-emas.cn-hangzhou.aliyuncs.com
-ads
-	telemetry2adash.man.aliyuncs.com
-ads
-	telemetry.adashx.ut.amap.com
-ads
-	telemetry3dualstack-logs.amap.com
-ads
-	telemetry)logs.amap.com
-ads
-	telemetry1v6-adashx.ut.amap.com
-ads
-	telemetry'adeventtracker.spotify.com
-ads$adstudio-assets.scdn.co
-ads#bloodhound.spotify.com
-adsadnet.sohu.com
-adsads.sohu.com
-ads!adv-sv-show.focus.cn
-ads!adv-sv-stat.focus.cn
-adsassp.sohu.com
-adsbdu.focus.cn
-adsfpb.sohu.com
-adsimp.go.sohu.com
-adsm.aty.sohu.com
-adsp.aty.sohu.com
-adspv.hd.sohu.com
-adspv.sohu.com
-adsqpb.sohu.com
-adsqpb1.sohu.com
-adsreke.at.sohu.com
-adstrack.sohu.com
-ads2mdn-cn.net
-ads2mdn.net
-adsadmob-cn.com
-ads	admob.com
-adsadsbygoogle.com
-adsadsense.com
-ads'adsensecustomsearchads.com
-ads%adsenseformobileapps.com
-ads!adservice.google.com
-ads$adtrafficquality.google
-ads$advertisercommunity.com
-ads%advertiserscommunity.com
-ads"adwords-community.com
-adsadwords.com
-adsadwordsexpress.com
-ads%analytics-alv.google.com
-ads!app-ads-services.com
-ads'app-analytics-services.com
-ads+app-analytics-services-att.com
-ads#app-measurement-cn.com
-ads app-measurement.com
-adsdoubleclick-cn.net
-adsdoubleclick.cn
-adsdoubleclick.com
-adsdoubleclick.net
-adsdoubleclick.ne.jp
-adsfcmatch.google.com
-ads$google-analytics-cn.com
-ads!google-analytics.com
-adsgoogleadapis.com
-ads&googleadapis.l.google.com
-adsgoogleads-cn.com
-adsgoogleads.com
-ads$googleadservices-cn.com
-ads!googleadservices.com
-ads googleadsserving.cn
-ads googleanalytics.com
-ads"googleoptimize-cn.com
-adsgoogleoptimize.com
-ads%googlesyndication-cn.com
-ads"googlesyndication.com
-ads$googletagmanager-cn.com
-ads!googletagmanager.com
-ads%googletagservices-cn.com
-ads"googletagservices.com
-ads*googletraveladservices-cn.com
-ads'googletraveladservices.com
-adsgooglevads-cn.com
-ads mail-ads.google.com
-ads!mobileads.google.com
-ads)marketingplatform.google.com
-ads pagead.l.google.com
-ads#partnerad.l.google.com
-ads
-urchin.com
-ads!analytics.google.com
-adsads.youtube.com
-ads)stat.m.jd.com
-ads
-	telemetryads-union.jd.com
-adsads.union.jd.com
-adsc-nfa.jd.com
-adscps.360buy.com
-ads
-gia.jd.com
-adsimg-x.jd.com
-ads
-jzt.jd.com
+	telemetrysnapads.com
+adsads.yahoo.com
+adsgemini.yahoo.com
+adsysm.yahoo.com
 ads
 ad.mail.ru
 adsads.viqeo.tv
@@ -819,39 +310,52 @@ advk.vk.ru
 ads
 	telemetry/stats.vk-portal.net
 ads
-	telemetryads-pixiv.net
-adsc.sayhi.360.cn
-adsfenxi.360.cn
-ads	fenxi.com
-adslianmeng.360.cn
+	telemetry ads-img.mozilla.org
+adsads.mozilla.org
+adsads-pixiv.net
+adsadnet.sohu.com
+adsads.sohu.com
+ads!adv-sv-show.focus.cn
+ads!adv-sv-stat.focus.cn
+adsassp.sohu.com
+adsbdu.focus.cn
+adsfpb.sohu.com
+adsimp.go.sohu.com
+adsm.aty.sohu.com
+adsp.aty.sohu.com
+adspv.hd.sohu.com
+adspv.sohu.com
+adsqpb.sohu.com
+adsqpb1.sohu.com
+adsreke.at.sohu.com
+adstrack.sohu.com
+adsads-twitter.com
+ads ads-api.twitter.com
+ads6o30969.ingest.us.sentry.io
+ads
+	telemetry amazon-adsystem.com
+adsserving-sys.com
+adsad.games.dmm.com
+adsbluekai.com
+adsfout.jp
+adsgmossp-sp.jp
+adsi-mobile.co.jp
+adsim-apps.net
+adsimpact-ad.jp
+ads	ladsp.com
+adsmicroad.co.jp
 ads
-mediav.com
-adsmvad.com
-adsqhupdate.com
-adss.360.cn
-adss.so.360.cn
-adss.union.360.cn
-adsads.yahoo.com
-adsgemini.yahoo.com
-adsysm.yahoo.com
-ads/disney.my.sentry.io
+microad.jp
+ads	socdm.com
+ads-metrika.kontur.ru
 ads
-	telemetryadbkwai.com
-ads
-adkwai.com
-adsadukwai.com
-adse.kuaishou.cn
-adse.kuaishou.com
-ads/log-sdk.gifshow.com
+	telemetry.sentry.kontur.host
 ads
-	telemetry-wlog.kuaishou.com
-ads
-	telemetry/apilog-web.acfun.cn
-ads
-	telemetryapple.www.letv.com
-adsark.letv.com
-adsdc.letv.com
-adsg3.letv.com
+	telemetryads.unitychina.cn
+ads$splash-ads.cdn.unity.cn
+ads%splash-ads.unitychina.cn
+adsunityads.unity.cn
+ads#unityads.unitychina.cn
 adse.mindbox.ru
 adsg.mindbox.ru
 adss.mindbox.ru
@@ -864,48 +368,179 @@ adkwai.com
 ads
 	telemetry1sentry.popmechanic.ru
 ads
+	telemetry
+adsgram.ai
+ads2collector.xhamster.com
+ads
+	telemetry2mdn-cn.net
+ads2mdn.net
+adsadmob-cn.com
+ads	admob.com
+adsadsbygoogle.com
+adsadsense.com
+ads'adsensecustomsearchads.com
+ads%adsenseformobileapps.com
+ads!adservice.google.com
+ads$adtrafficquality.google
+ads$advertisercommunity.com
+ads%advertiserscommunity.com
+ads"adwords-community.com
+adsadwords.com
+adsadwordsexpress.com
+ads%analytics-alv.google.com
+ads!app-ads-services.com
+ads'app-analytics-services.com
+ads+app-analytics-services-att.com
+ads#app-measurement-cn.com
+ads app-measurement.com
+adsdoubleclick-cn.net
+adsdoubleclick.cn
+adsdoubleclick.com
+adsdoubleclick.net
+adsdoubleclick.ne.jp
+adsfcmatch.google.com
+ads$google-analytics-cn.com
+ads!google-analytics.com
+adsgoogleadapis.com
+ads&googleadapis.l.google.com
+adsgoogleads-cn.com
+adsgoogleads.com
+ads$googleadservices-cn.com
+ads!googleadservices.com
+ads googleadsserving.cn
+ads googleanalytics.com
+ads"googleoptimize-cn.com
+adsgoogleoptimize.com
+ads%googlesyndication-cn.com
+ads"googlesyndication.com
+ads$googletagmanager-cn.com
+ads!googletagmanager.com
+ads%googletagservices-cn.com
+ads"googletagservices.com
+ads*googletraveladservices-cn.com
+ads'googletraveladservices.com
+adsgooglevads-cn.com
+ads mail-ads.google.com
+ads!mobileads.google.com
+ads)marketingplatform.google.com
+ads pagead.l.google.com
+ads#partnerad.l.google.com
+ads
+urchin.com
+ads!analytics.google.com
+adsads.youtube.com
+adssamsungadhub.com
+adssamsungads.com
+ads.beacon.sina.com.cn
+ads
+	telemetry'log.sina.cn
+ads
+	telemetry(log2.sina.cn
+ads
+	telemetry/sbeacon.sina.com.cn
+ads
+	telemetry(slog.sina.cn
+ads
+	telemetry,slog.sina.com.cn
+ads
+	telemetryad.sina.com.cn
+adsad.us.sinaimg.cn
+adsadbox.sina.com.cn
+ads!adimg.mobile.sina.cn
+ads adimg.uve.weibo.com
+adsads.sina.com
+adsalitui.weibo.com
+adsbiz.weibo.com
+ads%click.uve.mobile.sina.cn
+ads click.uve.weibo.com
+ads log.mix.sina.com.cn
+adsmixer.sina.cn
+adsp4p.sina.com.cn
+adsrs.sinajs.cn
+ads
+sa.sina.cn
+ads$sdkclick.mobile.sina.cn
+ads&wapwbclick.mobile.sina.cn
+ads#wbclick.mobile.sina.cn
+adsadbkwai.com
+ads
+adkwai.com
+adsadukwai.com
+adse.kuaishou.cn
+adse.kuaishou.com
+ads/log-sdk.gifshow.com
+ads
+	telemetry-wlog.kuaishou.com
+ads
+	telemetry/apilog-web.acfun.cn
+ads
+	telemetryad.ozone.ru
+adsadv.ozon.ru
+adsagency-adv.ozon.ru
+ads"analytics-adv.ozon.ru
+ads"beginners-adv.ozon.ru
+ads+google-analytics-suite.ozon.ru
+ads"loyalnost-adv.ozon.ru
+adsnew-adv.ozon.ru
+ads%prodvizhenie-adv.ozon.ru
+ads"questions-adv.ozon.ru
+adsxapi.ozon.by
+adsxapi.ozon.com
+adsxapi.ozon.com.by
+adsxapi.ozon.com.kz
+adsxapi.ozon.kz
+adsxapi.ozon.ru
+adsxapi.ozonru.me
+ads*sentry.ozon.ru
+ads
+	telemetry7analytics.cloud.unity3d.com
+ads
+	telemetry2perf.cloud.unity3d.com
+ads
+	telemetry9perf-events.cloud.unity3d.com
+ads
+	telemetry)config.uca.cloud.unity3d.com
+ads"cdp.cloud.unity3d.com
+ads0#prd-lender.cdp.internal.unity3d.com
+adsiads.unity3d.com
+ads!unityads.unity3d.com
+ads	ads.x5.ru
+adsads.x5media.ru
+ads(sentry.x5.ru
+ads
+	telemetry a.market.xiaomi.com
+adsad.intl.xiaomi.com
+ads	ad.mi.com
+adsad.xiaomi.com
+adsad1.xiaomi.com
+adsadmob.xiaomi.com
+ads"adv.sec.intl.miui.com
+adsadv.sec.miui.com
+ads"misc.in.duokanbox.com
+adstjqonline.cn
+ads"tracker.ai.xiaomi.com
+ads%tracker.xiaomixiaoai.com
+adstracking.miui.com
+ads8data.mistat.india.xiaomi.com
+ads
+	telemetry7data.mistat.intl.xiaomi.com
+ads
+	telemetry6data.mistat.rus.xiaomi.com
+ads
+	telemetry2data.mistat.xiaomi.com
+ads
+	telemetry9logupdate.avlyun.sec.miui.com
+ads
+	telemetry+sentry.d.mi.com
+ads
+	telemetry/sentry.d.xiaomi.net
+ads
+	telemetry2stats.music.xiaomi.com
+ads
 	telemetryadx.36kr.com
-ads4api-secure.amplitude.com
+ads+fclog.baidu.com
 ads
-	telemetry7api-secure.eu.amplitude.com
-ads
-	telemetry0api-sr.amplitude.com
-ads
-	telemetry3api-sr.eu.amplitude.com
-ads
-	telemetry-api.amplitude.com
-ads
-	telemetry0api.eu.amplitude.com
-ads
-	telemetry.api2.amplitude.com
-ads
-	telemetry7assistant-api.amplitude.com
-ads
-	telemetry:assistant-api.eu.amplitude.com
-ads
-	telemetry-cdn.amplitude.com
-ads
-	telemetry0cdn.eu.amplitude.com
-ads
-	telemetry;engagement-static.amplitude.com
-ads
-	telemetry>"engagement-static.eu.amplitude.com
-ads
-	telemetry,gs.amplitude.com
-ads
-	telemetry/gs.eu.amplitude.com
-ads
-	telemetry-lab.amplitude.com
-ads
-	telemetry0lab.eu.amplitude.com
-ads
-	telemetry6regionconfig.amplitude.com
-ads
-	telemetry9regionconfig.eu.amplitude.com
-ads
-	telemetry7sr-client-cfg.amplitude.com
-ads
-	telemetry:sr-client-cfg.eu.amplitude.com
+	telemetry,pimlog.baidu.com
 ads
 	telemetryadscdn.baidu.com
 adsadx.xiaodutv.com
@@ -955,34 +590,443 @@ adkwai.com
 adswkctj.baidu.com
 adswm.baidu.com
 adszz.bdstatic.com
-ads+fclog.baidu.com
+ads!ads-api.duolingo.com
+ads6analytics.vpc.duolingo.com
 ads
-	telemetry,pimlog.baidu.com
+	telemetry0metrics.duolingo.com
 ads
 	telemetry2sentry.hetzner.company
 ads
-	telemetrykurogames-ads.com
-ads#analytics.facebook.com
+	telemetry&dt.dbankcloud.ru
+!cn
+adsads-union.jd.com
+adsads.union.jd.com
+adsc-nfa.jd.com
+adscps.360buy.com
+ads
+gia.jd.com
+adsimg-x.jd.com
+ads
+jzt.jd.com
+ads)stat.m.jd.com
+ads
+	telemetrya.mts.ru
+ads
+obs.mts.ru
+adsOB^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$
+ads"advertising.apple.com
+ads%api-adservices.apple.com
+adsiadsdk.apple.com
+adsiad.apple.com
+ads	qwapi.com
+ads#api-eu.carrotquest.app
+ads"api-eu.carrotquest.io
+ads#api-ru.carrotquest.app
+ads"api-ru.carrotquest.io
+ads'api-secure.carrotquest.app
+ads'api-secure.carrottrack.app
+ads api.carrotquest.app
+adsapi.carrotquest.io
+ads api.carrottrack.app
+adsapi.dashly.app
+ads api.dashlytrack.app
+adsclick.gamersky.com
+adsja.gamersky.com
+adsja1.gamersky.com
+adsja2.gamersky.com
+adswmbd.gamersky.com
+ads-sentry.iptv.rt.ru
+ads
+	telemetrytencentads.com
+adsad.browser.qq.com
+ads	ad.qq.com
+adsad.qun.qq.com
+adsad.weixin.qq.com
+ads!adfilter.imtt.qq.com
+adsadnet.qq.com
+adsadping.qq.com
+adsadpm.app.qq.com
+adsadsclick.qq.com
+adsadsfile.qq.com
+adsadshmmsg.qq.com
+adsadslvfile.qq.com
+adsadslvseed.qq.com
+ads%adsmind.apdcdn.tc.qq.com
+adsadsqqclick.qq.com
+adsadstestview.qq.com
+adsadsview.qq.com
+adsadsview2.qq.com
+adsadv.app.qq.com
+adsadver.qq.com
+adse.qq.com
+ads
+gdt.qq.com
+ads
+gdtimg.com
+adshq-tracking.qq.com
+adsisdspeed.qq.com
+ads
+mdt.qq.com
+adsmpush.qq.com
+adspgdt.gtimg.cn
+adspingjs.qq.com
+adspmir.3g.qq.com
+adspush.qq.com
+adsqqdata.ab.qq.com
+adstajs.qq.com
+adstcss.qq.com
+adsugdtimg.com
+ads
+wit.qq.com
+adsinte.sogou.com
+adsinte.sogoucdn.com
+adslu.sogou.com
+adslu.sogoucdn.com
+adspb.i.sogou.com
+adstheta.sogoucdn.com
+adsuranus.sogou.com
+ads"wuliao.epro.sogou.com
+ads ad.tencentmusic.com
+ads%adstats.tencentmusic.com
+adstmead.y.qq.com
+adstmeadcomm.y.qq.com
+ads"ads.service.kugou.com
+ads%adserviceretry.kglink.cn
+ads%adserviceretry.kugou.com
+ads$adbehavior.ximalaya.com
+ads"adse.wsa.ximalaya.com
+adsadse.ximalaya.com
+ads-beacon.cdn.qq.com
+ads
+	telemetry)beacon.qq.com
+ads
+	telemetry,beaconcdn.qq.com
+ads
+	telemetry)btrace.qq.com
+ads
+	telemetry(bugly.qq.com
+ads
+	telemetry*log.tbs.qq.com
+ads
+	telemetry-monitor.uu.qq.com
+ads
+	telemetry)mtrace.qq.com
+ads
+	telemetry/report.qqweb.qq.com
+ads
+	telemetry+rmonitor.qq.com
+ads
+	telemetry)sngmta.qq.com
+ads
+	telemetry4tpstelemetry.tencent.com
+ads
+	telemetry(trace.qq.com
+ads
+	telemetry2badjs.weixinbridge.com
+ads
+	telemetry0monitor.music.qq.com
+ads
+	telemetry3report.tencentmusic.com
+ads
+	telemetry)stat.y.qq.com
+ads
+	telemetry8htrace.wetvinfo.com
+!cn
+ads
+	telemetry,crash2.zhihu.com
+ads
+	telemetry9zhihu-web-analytics.zhihu.com
+ads
+	telemetry*logger.qmai.cn
+ads
+	telemetry5tracking.mcdonalds.com.cn
+ads
+	telemetry1trackingprd.hwwt8.com
+ads
+	telemetry4trackserver.shuxinyc.com
+ads
+	telemetry#analytics.facebook.com
 adsfacebookads.com
 adspixel.facebook.com
 ads graph.instagram.com
 ads)graph-fallback.instagram.com
-ads ads-img.mozilla.org
-adsads.mozilla.org
-ads	ads.x5.ru
-adsads.x5media.ru
-ads(sentry.x5.ru
+adsc.sayhi.360.cn
+adsfenxi.360.cn
+ads	fenxi.com
+adslianmeng.360.cn
+ads
+mediav.com
+adsmvad.com
+adsqhupdate.com
+adss.360.cn
+adss.so.360.cn
+adss.union.360.cn
+ads6insights-collector.gog.com
 ads
-	telemetry"advertising.adobe.com
+	telemetryapple.www.letv.com
+adsark.letv.com
+adsdc.letv.com
+adsg3.letv.com
+ads8browser-intake-datadoghq.com
+ads
+	telemetry4o207216.ingest.sentry.io
+ads
+	telemetry7o207216.ingest.us.sentry.io
+ads
+	telemetry3o33249.ingest.sentry.io
+ads
+	telemetry6o33249.ingest.us.sentry.io
+ads
+	telemetry!openai.qualtrics.com
+adsadfox.ru
+adsadfox.yandex.ru
+adsadmetrica.ru
+ads
+ads.yandex
+adsads.yandex.ru
+adsadv.yandex.com
+adsadv.yandex.ru
+adsan.yandex.ru
+adsbs.yandex.ru
+adsclck.yandex.ru
+ads	yads.tech
+adsyango-ads.com
+adsadfstat.yandex.ru
+adsads.yandex.com
+adsads.yango.com
+adsadsdk.yandex.ru
+adsamc.yandex.ru
+adsclck.yandex.com
+adsclck.yandex.net
+adsclck.yango.com
+adsinformer.yandex.ru
+adspixel.yandex.com
+ads$report.ap.yandex-net.ru
+ads1appmetrica.yandex.com
+ads
+	telemetry1appmetrica.yandex.net
+ads
+	telemetry0appmetrica.yandex.ru
+ads
+	telemetry0appmetrica.yango.com
+ads
+	telemetry-counter.yandex.ru
+ads
+	telemetry(mc.yandex.ru
+ads
+	telemetry.metrika.yandex.com
+ads
+	telemetry.metrika.yandex.net
+ads
+	telemetry-metrika.yandex.ru
+ads
+	telemetry(webvisor.com
+ads
+	telemetry(webvisor.org
+ads
+	telemetry-yandex-metrica.ru
+ads
+	telemetry-yandexmetrica.com
+ads
+	telemetry7analytics.mobile.yandex.net
+ads
+	telemetry.log.strm.yandex.ru
+ads
+	telemetry)mc.yandex.com
+ads
+	telemetry)mc.yandex.net
+ads
+	telemetry(mc.yango.com
+ads
+	telemetrysyh.zybang.com
+ads"advertising.adobe.com
 ads
 demdex.net
 adstubemogul.com
-ads*stats.avito.ru
+adsa.alimama.cn
+adsadtrack.quark.cn
+adsfourier.taobao.com
+adsg.click.taobao.com
+ads"marketing.alibaba.com
+ads&nbsdk-baichuan.taobao.com
+ads!tns.simba.taobao.com
+adstrack.lc.quark.cn
+ads	ads.uc.cn
+adsadslot.uc.cn
+ads ad.api.3g.youku.com
+ads$ad.api.mobile.youku.com
+ads ad.mobile.youku.com
+adsatm.youku.com
+adsems.youku.com
+ads!guanggaoad.youku.com
+ads mobilemsg.youku.com
+adsmsg.youku.com
+adspl.youku.com
+ads yk-ssp.ad.youku.com
+ads ykad-data.youku.com
+adsaaid.umeng.com
+adsar.umeng.com
+ads#aspect-upush.umeng.com
+adsaudid.umeng.com
+adsccs.umeng.com
+adslog.umtrack.com
+adsnew-aaid.umeng.com
+ads2%new-aaid.umeng.com.gds.alibabadns.com
+adsoc.umeng.com
+adsresolve.umeng.com
+adsutoken.umeng.com
+ads
+w.cnzz.com
+adsz.gds.cnzz.com
+adsacjs.aliyun.com
+adsalimama.alicdn.com
+adsatanx.alicdn.com
+adsatanx2.alicdn.com
+ads$baichuan-sdk.alicdn.com
+ads&nbsdk-baichuan.alicdn.com
+adstce.alicdn.com
+ads!optimus-ads.amap.com
+ads0adash-c.m.taobao.com
 ads
-	telemetry>"o4504926511693824.ingest.sentry.io
+	telemetry1adash-c.ut.taobao.com
 ads
-	telemetrysamsungadhub.com
-adssamsungads.com
+	telemetry.adash.m.taobao.com
+ads
+	telemetry0adashbc.m.taobao.com
+ads
+	telemetry1adashbc.ut.taobao.com
+ads
+	telemetry/adashx.m.taobao.com
+ads
+	telemetry3adashx4ae.ut.taobao.com
+ads
+	telemetry2adashx4yt.m.taobao.com
+ads
+	telemetry2adashxgc.ut.taobao.com
+ads
+	telemetry-adsh.m.taobao.com
+ads
+	telemetry0c-adash.m.taobao.com
+ads
+	telemetry2h-adashx.ut.taobao.com
+ads
+	telemetry5h-adashx4yt.ut.taobao.com
+ads
+	telemetry0m-adash.m.taobao.com
+ads
+	telemetry.retcode.taobao.com
+ads
+	telemetry3v6-adashx.ut.taobao.com
+ads
+	telemetry,adashx.ut.ele.me
+ads
+	telemetry.h-adashx.ut.ele.me
+ads
+	telemetry/v6-adashx.ut.ele.me
+ads
+	telemetry/adashx.ut.youku.com
+ads
+	telemetry,e.stat.ykimg.com
+ads
+	telemetry1h-adashx.ut.youku.com
+ads
+	telemetry+lstat.youku.com
+ads
+	telemetry+p-log.ykimg.com
+ads
+	telemetry2passport-log.youku.com
+ads
+	telemetry1s-adashx.ut.youku.com
+ads
+	telemetry*stat.youku.com
+ads
+	telemetry3statis.api.3g.youku.com
+ads
+	telemetry2v6-adashx.ut.youku.com
+ads
+	telemetry4v6-adashx.ut.cainiao.com
+ads
+	telemetry*alog.umeng.com
+ads
+	telemetry/alog.umengcloud.com
+ads
+	telemetry+alogs.umeng.com
+ads
+	telemetry,alogus.umeng.com
+ads
+	telemetry,cnlogs.umeng.com
+ads
+	telemetry1cnlogs.umengcloud.com
+ads
+	telemetry-plbslog.umeng.com
+ads
+	telemetry+ulogs.umeng.com
+ads
+	telemetry0ulogs.umengcloud.com
+ads
+	telemetry?#adash-emas.cn-hangzhou.aliyuncs.com
+ads
+	telemetry2adash.man.aliyuncs.com
+ads
+	telemetry.adashx.ut.amap.com
+ads
+	telemetry3dualstack-logs.amap.com
+ads
+	telemetry)logs.amap.com
+ads
+	telemetry1v6-adashx.ut.amap.com
+ads
+	telemetrykurogames-ads.com
+adsad.cctv.com
+adsyoudaoads.com
+adsa.youdao.com
+ads%admusicpic.music.126.net
+adsads.music.126.net
+ads	g.163.com
+ads!iadmat.nosdn.127.net
+ads$iadmatapk.nosdn.127.net
+ads&iadmusicmat.music.126.net
+ads+iadmusicmatvideo.music.126.net
+ads-analytics.163.com
+ads
+	telemetry)crash.163.com
+ads
+	telemetry/crashlytics.163.com
+ads
+	telemetry0sentry.music.163.com
+ads
+	telemetrytdsdk.cpatrk.net
+ads
+neon.click
+adssbermarketing.ru
+adsads.sber.ru
+adsvisor.sberbank.ru
+ads:error-tracking.megamarket.tech
+ads
+	telemetry0metrics.21-school.ru
+ads
+	telemetry/sentry.sberauto.com
+ads
+	telemetry8tracing-http.megamarket.tech
+ads
+	telemetry3clickstream.sberbank.ru
+ads
+	telemetry
+clarity.ms
+adsmicrosoftads.com
+ads	msads.net
+adsbingads.com
+ads*nelreports.net
+ads
+	telemetry6browser.events.data.msn.cn
+ads
+	telemetry7browser.events.data.msn.com
+ads
+	telemetry7log-upload-os.hoyoverse.com
+ads
+	telemetry1log-upload.mihoyo.com
+ads
+	telemetryad.api.moji.com
 ads#ads-uo.api.leiniao.com
 ads#ads-ut.api.leiniao.com
 adsads.api.my7v.com
@@ -993,56 +1037,7 @@ demdex.net
 ads"ads-o.res.leiniao.com
 adsads-api-t.my7v.com
 ads isms-o.api.my7v.com
-ads a.market.xiaomi.com
-adsad.intl.xiaomi.com
-ads	ad.mi.com
-adsad.xiaomi.com
-adsad1.xiaomi.com
-adsadmob.xiaomi.com
-ads"adv.sec.intl.miui.com
-adsadv.sec.miui.com
-ads"misc.in.duokanbox.com
-adstjqonline.cn
-ads"tracker.ai.xiaomi.com
-ads%tracker.xiaomixiaoai.com
-adstracking.miui.com
-ads8data.mistat.india.xiaomi.com
-ads
-	telemetry7data.mistat.intl.xiaomi.com
-ads
-	telemetry6data.mistat.rus.xiaomi.com
-ads
-	telemetry2data.mistat.xiaomi.com
-ads
-	telemetry9logupdate.avlyun.sec.miui.com
-ads
-	telemetry+sentry.d.mi.com
-ads
-	telemetry/sentry.d.xiaomi.net
-ads
-	telemetry2stats.music.xiaomi.com
-ads
-	telemetrysyh.zybang.com
-adsad.ozone.ru
-adsadv.ozon.ru
-adsagency-adv.ozon.ru
-ads"analytics-adv.ozon.ru
-ads"beginners-adv.ozon.ru
-ads+google-analytics-suite.ozon.ru
-ads"loyalnost-adv.ozon.ru
-adsnew-adv.ozon.ru
-ads%prodvizhenie-adv.ozon.ru
-ads"questions-adv.ozon.ru
-adsxapi.ozon.by
-adsxapi.ozon.com
-adsxapi.ozon.com.by
-adsxapi.ozon.com.kz
-adsxapi.ozon.kz
-adsxapi.ozon.ru
-adsxapi.ozonru.me
-ads*sentry.ozon.ru
-ads
-	telemetryad.toutiao.com
+adsad.toutiao.com
 adsbds.snssdk.com
 adsbyteadverts.com
 adscsjplatform.com
@@ -1101,50 +1096,370 @@ demdex.net
 !cn
 ads$ads.tiktok.com
 !cn
-ads,crash2.zhihu.com
+ads$ad-channel.diwodiwo.xyz
+ads$ad-display.diwodiwo.xyz
+ads'adeventtracker.spotify.com
+ads$adstudio-assets.scdn.co
+ads#bloodhound.spotify.com
+ads*stats.avito.ru
 ads
-	telemetry9zhihu-web-analytics.zhihu.com
+	telemetry&stats.wordpress.com
+	telemetrystats.wp.com
+	telemetry:error-tracking.megamarket.tech
 ads
-	telemetry2sentry.hetzner.company
+	telemetry0metrics.21-school.ru
+ads
+	telemetry/sentry.sberauto.com
+ads
+	telemetry8tracing-http.megamarket.tech
+ads
+	telemetry3clickstream.sberbank.ru
+ads
+	telemetrysegment.com
+ads
+segment.io
+adssegmenthub.com
+adssegmentify.com
+ads adobestats.io
+	telemetry
+mmstat.com
+	telemetry shuqistat.com
+	telemetry0adash-c.m.taobao.com
+ads
+	telemetry1adash-c.ut.taobao.com
+ads
+	telemetry.adash.m.taobao.com
+ads
+	telemetry0adashbc.m.taobao.com
+ads
+	telemetry1adashbc.ut.taobao.com
+ads
+	telemetry/adashx.m.taobao.com
+ads
+	telemetry3adashx4ae.ut.taobao.com
+ads
+	telemetry2adashx4yt.m.taobao.com
+ads
+	telemetry2adashxgc.ut.taobao.com
+ads
+	telemetry-adsh.m.taobao.com
+ads
+	telemetry0c-adash.m.taobao.com
+ads
+	telemetry2h-adashx.ut.taobao.com
+ads
+	telemetry5h-adashx4yt.ut.taobao.com
+ads
+	telemetry0m-adash.m.taobao.com
+ads
+	telemetry.retcode.taobao.com
+ads
+	telemetry3v6-adashx.ut.taobao.com
+ads
+	telemetry,adashx.ut.ele.me
+ads
+	telemetry.h-adashx.ut.ele.me
+ads
+	telemetry/v6-adashx.ut.ele.me
+ads
+	telemetry/adashx.ut.youku.com
+ads
+	telemetry,e.stat.ykimg.com
+ads
+	telemetry1h-adashx.ut.youku.com
+ads
+	telemetry+lstat.youku.com
+ads
+	telemetry+p-log.ykimg.com
+ads
+	telemetry2passport-log.youku.com
+ads
+	telemetry1s-adashx.ut.youku.com
+ads
+	telemetry*stat.youku.com
+ads
+	telemetry3statis.api.3g.youku.com
+ads
+	telemetry2v6-adashx.ut.youku.com
+ads
+	telemetry4v6-adashx.ut.cainiao.com
+ads
+	telemetry*alog.umeng.com
+ads
+	telemetry/alog.umengcloud.com
+ads
+	telemetry+alogs.umeng.com
+ads
+	telemetry,alogus.umeng.com
+ads
+	telemetry,cnlogs.umeng.com
+ads
+	telemetry1cnlogs.umengcloud.com
+ads
+	telemetry-plbslog.umeng.com
+ads
+	telemetry+ulogs.umeng.com
+ads
+	telemetry0ulogs.umengcloud.com
+ads
+	telemetry?#adash-emas.cn-hangzhou.aliyuncs.com
+ads
+	telemetry2adash.man.aliyuncs.com
+ads
+	telemetry.adashx.ut.amap.com
+ads
+	telemetry3dualstack-logs.amap.com
+ads
+	telemetry)logs.amap.com
+ads
+	telemetry1v6-adashx.ut.amap.com
+ads
+	telemetry4cloudflareinsights-cn.com
+cn
+	telemetry+log.hunantv.com
+ads
+	telemetry.log.v2.hunantv.com
+ads
+	telemetry-beacon.cdn.qq.com
+ads
+	telemetry)beacon.qq.com
+ads
+	telemetry,beaconcdn.qq.com
+ads
+	telemetry)btrace.qq.com
+ads
+	telemetry(bugly.qq.com
+ads
+	telemetry*log.tbs.qq.com
+ads
+	telemetry-monitor.uu.qq.com
+ads
+	telemetry)mtrace.qq.com
+ads
+	telemetry/report.qqweb.qq.com
+ads
+	telemetry+rmonitor.qq.com
+ads
+	telemetry)sngmta.qq.com
+ads
+	telemetry4tpstelemetry.tencent.com
+ads
+	telemetry(trace.qq.com
+ads
+	telemetry2badjs.weixinbridge.com
+ads
+	telemetry0monitor.music.qq.com
+ads
+	telemetry3report.tencentmusic.com
+ads
+	telemetry)stat.y.qq.com
+ads
+	telemetry8htrace.wetvinfo.com
+!cn
+ads
+	telemetry/disney.my.sentry.io
+ads
+	telemetry1incoming.telemetry.mozilla.org
+	telemetry5"incoming-telemetry.thunderbird.net
+	telemetry	akstat.io
+	telemetry*logger.qmai.cn
+ads
+	telemetry5tracking.mcdonalds.com.cn
+ads
+	telemetry1trackingprd.hwwt8.com
+ads
+	telemetry4trackserver.shuxinyc.com
+ads
+	telemetry4cloudflareinsights-cn.com
+cn
+	telemetry)cloudflareinsights.com
+	telemetry)stat.m.jd.com
+ads
+	telemetry meitustat.com
+	telemetry*nelreports.net
+ads
+	telemetry6browser.events.data.msn.cn
+ads
+	telemetry7browser.events.data.msn.com
+ads
+	telemetry)applicationinsights.io
+	telemetry*applicationinsights.net
+	telemetryaria.ms
+	telemetry%data.microsoft.com
+	telemetry*telemetry.microsoft.com
+	telemetry0applicationinsights.azure.com
+	telemetry"cafe.github.com
+	telemetry'collector.github.com
+	telemetryB/copilot-telemetry-service.githubusercontent.com
+	telemetry:'copilot-telemetry.githubusercontent.com
+	telemetry/dc.services.visualstudio.com
+	telemetry/rt.services.visualstudio.com
+	telemetry>"o4504926511693824.ingest.sentry.io
+ads
+	telemetry:analytics-stage.wildberries.ru
+ads
+	telemetry4analytics.wildberries.ru
+ads
+	telemetry4marketplace-sentry.wb.ru
+ads
+	telemetry(sentry.wb.ru
+ads
+	telemetry8web-analytics.wildberries.ru
 ads
 	telemetry(sentry.x5.ru
 ads
-	telemetry1appmetrica.yandex.com
+	telemetry$base.api.my7v.com
+	telemetry,dc-conf-o.api.leiniao.com
+	telemetry,dc-conf-t.api.leiniao.com
+	telemetry'dc-o.api.leiniao.com
+	telemetry'dc-t.api.leiniao.com
+	telemetry(dc-uo.api.leiniao.com
+	telemetry(dc-ut.api.leiniao.com
+	telemetry/qms-report-o.api.leiniao.com
+	telemetry/qms-report-t.api.leiniao.com
+	telemetry2collector.xhamster.com
 ads
-	telemetry1appmetrica.yandex.net
+	telemetry-extlog.snssdk.com
 ads
-	telemetry0appmetrica.yandex.ru
+	telemetry,log.zijieapi.com
 ads
-	telemetry0appmetrica.yango.com
+	telemetry6log3-applog-hl.fqnovel.com
 ads
-	telemetry-counter.yandex.ru
+	telemetry3log3-applog.fqnovel.com
 ads
-	telemetry(mc.yandex.ru
+	telemetry6log5-applog-hl.fqnovel.com
 ads
-	telemetry.metrika.yandex.com
+	telemetry3log5-applog.fqnovel.com
 ads
-	telemetry.metrika.yandex.net
+	telemetry8rtlog3-applog-hl.fqnovel.com
 ads
-	telemetry-metrika.yandex.ru
+	telemetry5rtlog3-applog.fqnovel.com
 ads
-	telemetry(webvisor.com
+	telemetry8rtlog5-applog-hl.fqnovel.com
 ads
-	telemetry(webvisor.org
+	telemetry5rtlog5-applog.fqnovel.com
 ads
-	telemetry-yandex-metrica.ru
+	telemetry3analytics-sg.tiktok.com
+!cn
+	telemetry0analytics.tiktok.com
+!cn
+	telemetry applogcdn.com
+	telemetry"volceapplog.com
+	telemetry7log-upload-os.hoyoverse.com
 ads
-	telemetry-yandexmetrica.com
+	telemetry.beacon.sina.com.cn
 ads
-	telemetry7analytics.mobile.yandex.net
+	telemetry'log.sina.cn
 ads
-	telemetry.log.strm.yandex.ru
+	telemetry(log2.sina.cn
 ads
-	telemetry)mc.yandex.com
+	telemetry/sbeacon.sina.com.cn
 ads
-	telemetry)mc.yandex.net
+	telemetry(slog.sina.cn
 ads
-	telemetry(mc.yango.com
+	telemetry,slog.sina.com.cn
 ads
+	telemetry-metrika.kontur.ru
+ads
+	telemetry.sentry.kontur.host
+ads
+	telemetry(apptracer.ru
+ads
+	telemetry,metrics.viqeo.tv
+ads
+	telemetry3sentry-ng.g.smailru.net
+ads
+	telemetry:srch-telemeter10.g.smailru.net
+ads
+	telemetry-sentry.dev-my.com
+ads
+	telemetry/sentry.dev-my.games
+ads
+	telemetry-sentry.rustore.ru
+ads
+	telemetry+sentry.viqeo.tv
+ads
+	telemetry3stats.dahlmessenger.com
+ads
+	telemetry1stats.dev.telega.info
+ads
+	telemetry,stats.rustore.ru
+ads
+	telemetry-stats.telega.info
+ads
+	telemetry'log.dzen.ru
+ads
+	telemetry/stats.vk-portal.net
+ads
+	telemetry8browser-intake-datadoghq.com
+ads
+	telemetry4o207216.ingest.sentry.io
+ads
+	telemetry7o207216.ingest.us.sentry.io
+ads
+	telemetry3o33249.ingest.sentry.io
+ads
+	telemetry6o33249.ingest.us.sentry.io
+ads
+	telemetry2sentry.hetzner.company
+ads
+	telemetry-analytics.163.com
+ads
+	telemetry)crash.163.com
+ads
+	telemetry/crashlytics.163.com
+ads
+	telemetry0sentry.music.163.com
+ads
+	telemetry7analytics.cloud.unity3d.com
+ads
+	telemetry2perf.cloud.unity3d.com
+ads
+	telemetry9perf-events.cloud.unity3d.com
+ads
+	telemetry-sentry.mindbox.ru
+ads
+	telemetry1sentry.popmechanic.ru
+ads
+	telemetry-sentry.iptv.rt.ru
+ads
+	telemetry6analytics.vpc.duolingo.com
+ads
+	telemetry0metrics.duolingo.com
+ads
+	telemetry*sentry.ozon.ru
+ads
+	telemetry8data.mistat.india.xiaomi.com
+ads
+	telemetry7data.mistat.intl.xiaomi.com
+ads
+	telemetry6data.mistat.rus.xiaomi.com
+ads
+	telemetry2data.mistat.xiaomi.com
+ads
+	telemetry9logupdate.avlyun.sec.miui.com
+ads
+	telemetry+sentry.d.mi.com
+ads
+	telemetry/sentry.d.xiaomi.net
+ads
+	telemetry2stats.music.xiaomi.com
+ads
+	telemetry,crash2.zhihu.com
+ads
+	telemetry9zhihu-web-analytics.zhihu.com
+ads
+	telemetry6insights-collector.gog.com
+ads
+	telemetry1log-upload.mihoyo.com
+ads
+	telemetry/log-sdk.gifshow.com
+ads
+	telemetry-wlog.kuaishou.com
+ads
+	telemetry/apilog-web.acfun.cn
+ads
+	telemetry#paypalbeacon.com
 	telemetry4api-secure.amplitude.com
 ads
 	telemetry7api-secure.eu.amplitude.com
@@ -1187,124 +1502,46 @@ demdex.net
 ads
 	telemetry:sr-client-cfg.eu.amplitude.com
 ads
-	telemetry)applicationinsights.io
-	telemetry*applicationinsights.net
-	telemetryaria.ms
-	telemetry%data.microsoft.com
-	telemetry*telemetry.microsoft.com
-	telemetry"cafe.github.com
-	telemetry'collector.github.com
-	telemetryB/copilot-telemetry-service.githubusercontent.com
-	telemetry:'copilot-telemetry.githubusercontent.com
-	telemetry/dc.services.visualstudio.com
-	telemetry/rt.services.visualstudio.com
-	telemetry0applicationinsights.azure.com
-	telemetry*nelreports.net
+	telemetry1appmetrica.yandex.com
 ads
-	telemetry6browser.events.data.msn.cn
+	telemetry1appmetrica.yandex.net
 ads
-	telemetry7browser.events.data.msn.com
+	telemetry0appmetrica.yandex.ru
 ads
-	telemetry)cloudflareinsights.com
-	telemetry4cloudflareinsights-cn.com
-cn
-	telemetry/disney.my.sentry.io
+	telemetry0appmetrica.yango.com
 ads
-	telemetry6analytics.vpc.duolingo.com
+	telemetry-counter.yandex.ru
 ads
-	telemetry0metrics.duolingo.com
+	telemetry(mc.yandex.ru
 ads
-	telemetry/log-sdk.gifshow.com
+	telemetry.metrika.yandex.com
 ads
-	telemetry-wlog.kuaishou.com
+	telemetry.metrika.yandex.net
 ads
-	telemetry/apilog-web.acfun.cn
+	telemetry-metrika.yandex.ru
 ads
-	telemetry)stat.m.jd.com
+	telemetry(webvisor.com
 ads
-	telemetry*sentry.ozon.ru
+	telemetry(webvisor.org
 ads
-	telemetry8browser-intake-datadoghq.com
+	telemetry-yandex-metrica.ru
 ads
-	telemetry4o207216.ingest.sentry.io
+	telemetry-yandexmetrica.com
 ads
-	telemetry7o207216.ingest.us.sentry.io
+	telemetry7analytics.mobile.yandex.net
 ads
-	telemetry3o33249.ingest.sentry.io
+	telemetry.log.strm.yandex.ru
 ads
-	telemetry6o33249.ingest.us.sentry.io
+	telemetry)mc.yandex.com
 ads
-	telemetry>"o4504926511693824.ingest.sentry.io
+	telemetry)mc.yandex.net
 ads
-	telemetry-beacon.cdn.qq.com
-ads
-	telemetry)beacon.qq.com
-ads
-	telemetry,beaconcdn.qq.com
-ads
-	telemetry)btrace.qq.com
-ads
-	telemetry(bugly.qq.com
-ads
-	telemetry*log.tbs.qq.com
-ads
-	telemetry-monitor.uu.qq.com
-ads
-	telemetry)mtrace.qq.com
-ads
-	telemetry/report.qqweb.qq.com
-ads
-	telemetry+rmonitor.qq.com
-ads
-	telemetry)sngmta.qq.com
-ads
-	telemetry4tpstelemetry.tencent.com
-ads
-	telemetry(trace.qq.com
-ads
-	telemetry0monitor.music.qq.com
-ads
-	telemetry3report.tencentmusic.com
-ads
-	telemetry)stat.y.qq.com
-ads
-	telemetry2badjs.weixinbridge.com
-ads
-	telemetry8htrace.wetvinfo.com
-!cn
+	telemetry(mc.yango.com
 ads
 	telemetry+fclog.baidu.com
 ads
 	telemetry,pimlog.baidu.com
 ads
-	telemetry-extlog.snssdk.com
-ads
-	telemetry,log.zijieapi.com
-ads
-	telemetry6log3-applog-hl.fqnovel.com
-ads
-	telemetry3log3-applog.fqnovel.com
-ads
-	telemetry6log5-applog-hl.fqnovel.com
-ads
-	telemetry3log5-applog.fqnovel.com
-ads
-	telemetry8rtlog3-applog-hl.fqnovel.com
-ads
-	telemetry5rtlog3-applog.fqnovel.com
-ads
-	telemetry8rtlog5-applog-hl.fqnovel.com
-ads
-	telemetry5rtlog5-applog.fqnovel.com
-ads
-	telemetry3analytics-sg.tiktok.com
-!cn
-	telemetry0analytics.tiktok.com
-!cn
-	telemetry applogcdn.com
-	telemetry"volceapplog.com
-	telemetry4cloudflareinsights-cn.com
-cn
 	telemetry?$crashlyticsreports-pa.googleapis.com
 cn
 	telemetry<!firebase-settings.crashlytics.com
@@ -1313,248 +1550,11 @@ demdex.net
 cn
 	telemetry4!firebaselogging-pa.googleapis.com
 	telemetry1firebaselogging.googleapis.com
-	telemetry$base.api.my7v.com
-	telemetry,dc-conf-o.api.leiniao.com
-	telemetry,dc-conf-t.api.leiniao.com
-	telemetry'dc-o.api.leiniao.com
-	telemetry'dc-t.api.leiniao.com
-	telemetry(dc-uo.api.leiniao.com
-	telemetry(dc-ut.api.leiniao.com
-	telemetry/qms-report-o.api.leiniao.com
-	telemetry/qms-report-t.api.leiniao.com
-	telemetry:analytics-stage.wildberries.ru
-ads
-	telemetry4analytics.wildberries.ru
-ads
-	telemetry4marketplace-sentry.wb.ru
-ads
-	telemetry(sentry.wb.ru
-ads
-	telemetry8web-analytics.wildberries.ru
-ads
-	telemetry meitustat.com
-	telemetry7analytics.cloud.unity3d.com
-ads
-	telemetry2perf.cloud.unity3d.com
-ads
-	telemetry9perf-events.cloud.unity3d.com
-ads
-	telemetry-metrika.kontur.ru
-ads
-	telemetry.sentry.kontur.host
-ads
-	telemetrysegment.com
-ads
-segment.io
-adssegmenthub.com
-adssegmentify.com
-ads(apptracer.ru
-ads
-	telemetry,metrics.viqeo.tv
-ads
-	telemetry3sentry-ng.g.smailru.net
-ads
-	telemetry:srch-telemeter10.g.smailru.net
-ads
-	telemetry-sentry.dev-my.com
-ads
-	telemetry/sentry.dev-my.games
-ads
-	telemetry-sentry.rustore.ru
-ads
-	telemetry+sentry.viqeo.tv
-ads
-	telemetry3stats.dahlmessenger.com
-ads
-	telemetry1stats.dev.telega.info
-ads
-	telemetry,stats.rustore.ru
-ads
-	telemetry-stats.telega.info
-ads
-	telemetry'log.dzen.ru
-ads
-	telemetry/stats.vk-portal.net
-ads
-	telemetry1log-upload.mihoyo.com
-ads
-	telemetry1incoming.telemetry.mozilla.org
-	telemetry5"incoming-telemetry.thunderbird.net
-	telemetry*logger.qmai.cn
-ads
-	telemetry5tracking.mcdonalds.com.cn
-ads
-	telemetry1trackingprd.hwwt8.com
-ads
-	telemetry4trackserver.shuxinyc.com
-ads
-	telemetry7log-upload-os.hoyoverse.com
-ads
-	telemetry:error-tracking.megamarket.tech
-ads
-	telemetry0metrics.21-school.ru
-ads
-	telemetry/sentry.sberauto.com
-ads
-	telemetry8tracing-http.megamarket.tech
-ads
-	telemetry3clickstream.sberbank.ru
-ads
-	telemetry.beacon.sina.com.cn
-ads
-	telemetry'log.sina.cn
-ads
-	telemetry(log2.sina.cn
-ads
-	telemetry/sbeacon.sina.com.cn
-ads
-	telemetry(slog.sina.cn
-ads
-	telemetry,slog.sina.com.cn
-ads
-	telemetry2collector.xhamster.com
-ads
-	telemetry8data.mistat.india.xiaomi.com
-ads
-	telemetry7data.mistat.intl.xiaomi.com
-ads
-	telemetry6data.mistat.rus.xiaomi.com
-ads
-	telemetry2data.mistat.xiaomi.com
-ads
-	telemetry9logupdate.avlyun.sec.miui.com
-ads
-	telemetry+sentry.d.mi.com
-ads
-	telemetry/sentry.d.xiaomi.net
-ads
-	telemetry2stats.music.xiaomi.com
-ads
-	telemetry
-mmstat.com
-	telemetry shuqistat.com
-	telemetry0adash-c.m.taobao.com
-ads
-	telemetry1adash-c.ut.taobao.com
-ads
-	telemetry.adash.m.taobao.com
-ads
-	telemetry0adashbc.m.taobao.com
-ads
-	telemetry1adashbc.ut.taobao.com
-ads
-	telemetry/adashx.m.taobao.com
-ads
-	telemetry3adashx4ae.ut.taobao.com
-ads
-	telemetry2adashx4yt.m.taobao.com
-ads
-	telemetry2adashxgc.ut.taobao.com
-ads
-	telemetry-adsh.m.taobao.com
-ads
-	telemetry0c-adash.m.taobao.com
-ads
-	telemetry2h-adashx.ut.taobao.com
-ads
-	telemetry5h-adashx4yt.ut.taobao.com
-ads
-	telemetry0m-adash.m.taobao.com
-ads
-	telemetry.retcode.taobao.com
-ads
-	telemetry3v6-adashx.ut.taobao.com
-ads
-	telemetry,adashx.ut.ele.me
-ads
-	telemetry.h-adashx.ut.ele.me
-ads
-	telemetry/v6-adashx.ut.ele.me
-ads
-	telemetry4v6-adashx.ut.cainiao.com
-ads
-	telemetry*alog.umeng.com
-ads
-	telemetry/alog.umengcloud.com
-ads
-	telemetry+alogs.umeng.com
-ads
-	telemetry,alogus.umeng.com
-ads
-	telemetry,cnlogs.umeng.com
-ads
-	telemetry1cnlogs.umengcloud.com
-ads
-	telemetry-plbslog.umeng.com
-ads
-	telemetry+ulogs.umeng.com
-ads
-	telemetry0ulogs.umengcloud.com
-ads
-	telemetry/adashx.ut.youku.com
-ads
-	telemetry,e.stat.ykimg.com
-ads
-	telemetry1h-adashx.ut.youku.com
-ads
-	telemetry+lstat.youku.com
-ads
-	telemetry+p-log.ykimg.com
-ads
-	telemetry2passport-log.youku.com
-ads
-	telemetry1s-adashx.ut.youku.com
-ads
-	telemetry*stat.youku.com
-ads
-	telemetry3statis.api.3g.youku.com
-ads
-	telemetry2v6-adashx.ut.youku.com
-ads
-	telemetry?#adash-emas.cn-hangzhou.aliyuncs.com
-ads
-	telemetry2adash.man.aliyuncs.com
-ads
-	telemetry.adashx.ut.amap.com
-ads
-	telemetry3dualstack-logs.amap.com
-ads
-	telemetry)logs.amap.com
-ads
-	telemetry1v6-adashx.ut.amap.com
-ads
-	telemetry+log.hunantv.com
-ads
-	telemetry.log.v2.hunantv.com
-ads
-	telemetry sentry.ppy.sh
-	telemetry#paypalbeacon.com
-	telemetry-sentry.iptv.rt.ru
-ads
-	telemetry*stats.avito.ru
-ads
-	telemetry adobestats.io
-	telemetry	akstat.io
-	telemetry-sentry.mindbox.ru
-ads
-	telemetry1sentry.popmechanic.ru
-ads
-	telemetry&stats.wordpress.com
-	telemetrystats.wp.com
-	telemetry6insights-collector.gog.com
-ads
 	telemetry.ifacelog.iqiyi.com
 ads
 	telemetry,mbdlog.iqiyi.com
 ads
-	telemetry-analytics.163.com
-ads
-	telemetry)crash.163.com
-ads
-	telemetry/crashlytics.163.com
-ads
-	telemetry0sentry.music.163.com
-ads
+	telemetry sentry.ppy.sh
 	telemetry
 ª
 YOUTUBEjnn-pa.googleapis.comwide-youtube.l.google.comyoutube-ui.l.google.comyoutube.googleapis.com($youtubeembeddedplayer.googleapis.comyoutubei.googleapis.comyt3.googleusercontent.comyoutube
@@ -1715,37 +1715,33 @@ discord.ggdiscord.giftdiscord.giftsdiscord.mediadiscord.
 Ü
 WHATSAPP	wa.mewhatsapp-plus.infowhatsapp-plus.mewhatsapp-plus.netwhatsapp.ccwhatsapp.comwhatsapp.infowhatsapp.netwhatsapp.orgwhatsapp.tvwhatsappbrand.com
 Æ0
-CATEGORY-AI-!CN$ alkalicore-pa.clients.google.com%!alkalicore-pa.clients6.google.com*&alkalimakersuite-pa.clients.google.com+'alkalimakersuite-pa.clients6.google.com1-alkalimakersuiteapplets.pa.clients.google.com2.alkalimakersuiteapplets.pa.clients6.google.com51webchannel-alkalimakersuite-pa.clients.google.com62webchannel-alkalimakersuite-pa.clients6.google.comgeller-pa.googleapis.com#geminiweb-pa.clients.google.com$ geminiweb-pa.clients6.google.com%!generativelanguage.googleapis.com&"proactivebackend-pa.googleapis.com#robinfrontend-pa.googleapis.com)%appsgenaiserver-pa.clients.google.com*&appsgenaiserver-pa.clients6.google.com%!appsgenaiserver-pa.googleapis.com#cloudaicompanion.googleapis.comcloudcode-pa.googleapis.com%!daily-cloudcode-pa.googleapis.comaicode.clients.google.comaicode.clients6.google.comaicode.googleapis.comaida.googleapis.com!antigravity-pa.googleapis.comantigravity.googleapis.com'#antigravity.static.usercontent.goog"labstailwind.pa.googleapis.com notebooklm-pa.googleapis.comnotebooklm.googleapis.comaisandbox-pa.googleapis.comstitch.googleapis.com'#copilot-proxy.githubusercontent.com$ copilot-workspace.githubnext.com62production-copilot-host-westus.webpubsub.azure.com0,copilotprodattachments.blob.core.windows.net'#ppl-ai-file-upload.s3.amazonaws.compplx-res.cloudinary.com%!servd-anthropic-website.b-cdn.net openaiapi-site.azureedge.net&"openaiassets.blob.core.windows.net2.openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.netopenaicom.imgix.net1-openaicomproductionae4b.blob.core.windows.net.*production-openaicom-storage.azureedge.netflow.google
-v0.dev
-cohere.comcopilot-stg.comcopilot.comdeepwiki.comdeepwiki.orgclipdrop.co	jasper.aitypesafe.aikimi.aimoonshot.aiqwen.aiqwen.com	qwenlm.aicoderabbit.aikling.ailovable.applovable.devlovableproject.com
-v0.appantigravity-unleash.googagentclientprotocol.comanythingllm.comarena.aiartificialanalysis.aibolt.new	chutes.ai
+CATEGORY-AI-!CN$ alkalicore-pa.clients.google.com%!alkalicore-pa.clients6.google.com*&alkalimakersuite-pa.clients.google.com+'alkalimakersuite-pa.clients6.google.com1-alkalimakersuiteapplets.pa.clients.google.com2.alkalimakersuiteapplets.pa.clients6.google.com51webchannel-alkalimakersuite-pa.clients.google.com62webchannel-alkalimakersuite-pa.clients6.google.comgeller-pa.googleapis.com#geminiweb-pa.clients.google.com$ geminiweb-pa.clients6.google.com%!generativelanguage.googleapis.com&"proactivebackend-pa.googleapis.com#robinfrontend-pa.googleapis.com)%appsgenaiserver-pa.clients.google.com*&appsgenaiserver-pa.clients6.google.com%!appsgenaiserver-pa.googleapis.com#cloudaicompanion.googleapis.comcloudcode-pa.googleapis.com%!daily-cloudcode-pa.googleapis.comaicode.clients.google.comaicode.clients6.google.comaicode.googleapis.comaida.googleapis.com!antigravity-pa.googleapis.comantigravity.googleapis.com'#antigravity.static.usercontent.goog"labstailwind.pa.googleapis.com notebooklm-pa.googleapis.comnotebooklm.googleapis.comaisandbox-pa.googleapis.comstitch.googleapis.com'#ppl-ai-file-upload.s3.amazonaws.compplx-res.cloudinary.com%!servd-anthropic-website.b-cdn.net'#copilot-proxy.githubusercontent.com$ copilot-workspace.githubnext.com62production-copilot-host-westus.webpubsub.azure.com0,copilotprodattachments.blob.core.windows.net openaiapi-site.azureedge.net&"openaiassets.blob.core.windows.net2.openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.netopenaicom.imgix.net1-openaicomproductionae4b.blob.core.windows.net.*production-openaicom-storage.azureedge.nethuggingface.colovable.dev	cohere.ai
+cohere.comcopilot-stg.commanuscdn.comcopilot.commanus.imdeepwiki.comdeepwiki.orgclipdrop.co	jasper.aitypesafe.aikimi.aimoonshot.ailpsnmedia.netqwen.com	qwenlm.ai	tabbit.aikling.ailovable.appliveperson.netlovableproject.com
+v0.app
+v0.devagentclientprotocol.comanythingllm.comarena.aiartificialanalysis.aibolt.new	chutes.ai
 clawhub.ai	cline.botcommandcode.aicontext7.com
-crewai.comdevin.aidiabrowser.comdiabrowser.engineeringdify.aidreamgen.comduck.ai
-h2o.aisora.comsearchgpt.com
-openai.comkiro.devlangchain.comlmstudio.ai	lovart.aimagnific.commidjourney.com
+crewai.comdevin.aidiabrowser.comdiabrowser.engineeringdify.aidreamgen.comduck.aielevenlabsusercontent.com
+h2o.aikiro.devlangchain.comlmstudio.ai	lovart.aimagnific.commidjourney.com
 minimax.io
 mistral.ai
 mozilla.ai
 notegpt.ionousresearch.comnovelai.net
 ollama.com
 openart.aiopenclaw.aiopencode.aiopenrouter.aiopenspec.devplannotator.ai	qoder.comsider.aispicywriter.comsyntx.aitalkai.info	tapnow.ai
-tripo3d.aiundetectable.aiworkbuddy.ai	hf.cohf.spacehuggingface.co	llama.commeta.aimetaaiusercontent.commetaaivm.commuse.aivibes.aichatgpt.comchatgpt.site	grazie.aijetbrains.aiopenaimerge.comoaiusercontent.commanus.immanuscdn.compoe.com
-poecdn.netgrok.comgrokbot.comgrokipedia.comx.aioaistatsig.comcerebras.ai	tabbit.ai	cohere.ai
-ai.devgemma.ai	google.ai	ai.studioantigravity.googlegenerativeai.googledeepmind.googlejules.googlegemini.googleopal.googlelabs.googleg.aideepmind.comnotebooklm.googlenotebook.googleopenaifoundation.org
-crixet.comchat.comoaistatic.com
-openai.orgthemeforest.netenvatousercontent.com
-envato.comenvato-static.comyoumind.siteyoumind.com
-youmind.aiwindsurf.comwindsurf.buildcodeiumdata.comgroq.comelevenlabs.comelevenlabs.ioelevenlabsusercontent.comgithubcopilot.comliveperson.netlpsnmedia.netperplexity.aiperplexity.compplx.aisuno.aisuno.comant.devanthropic.comanthropic.teamantspace.devchatbotclaude.comclau.de	claude.ai
+tripo3d.aiundetectable.aiworkbuddy.aiflow.googleantigravity-unleash.googgemma.ai
+ai.dev	google.ai	ai.studioantigravity.googlegenerativeai.googledeepmind.googlejules.googlegemini.googleopal.googlelabs.googleg.aideepmind.comnotebooklm.googlenotebook.googleelevenlabs.ioelevenlabs.comcerebras.aix.aigrokipedia.comgrokbot.comgrok.comqwen.aisora.comsearchgpt.com
+openai.comchatgpt.comchatgpt.siteopenaimerge.comoaiusercontent.comgroq.comperplexity.aiperplexity.compplx.aicodeium.comcodeiumdata.comwindsurf.buildwindsurf.com
+youmind.aiyoumind.comyoumind.siteant.devanthropic.comanthropic.teamantspace.devchatbotclaude.comclau.de	claude.ai
 claude.app
 claude.com
 claude.dev
 claude.newclaude.siteclaudeacademy.comclaudemcpclient.comclaudemcpcontent.comclaudepages.devclaudestudio.comclaudeusercontent.com	comfy.orgcomfyci.orgcomfyregistry.orgoystermercury.topcursor-cdn.com
-cursor.com	cursor.shcursorapi.comcursorvm.comcodeium.comhost.livekit.cloudaistudio.google.comai.google.devgemini.google.comlabs.google.comgemini.gstatic.comflow.google.comstitch.withgoogle.comnotebooklm.google.comopal.google.comnotebook.google.comturn.livekit.cloudbard.google.comstitch.google.comcopilot.microsoft.com
-grok.x.comjules.google.comantigravity.google.comaidemos.meta.comai.meta.comchatgpt.livekit.cloudmakersuite.google.comcopilot.cloud.microsoft"coderabbit.gallery.vsassets.iograzie.aws.intellij.netgateway.ai.cloudflare.com!openai.com.cdn.cloudflare.net=9^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$B/copilot-telemetry-service.githubusercontent.com
-	telemetry:'copilot-telemetry.githubusercontent.com
-	telemetry5"http-intake.logs.us5.datadoghq.com
-	telemetry/o1158394.ingest.us.sentry.io
-	telemetrycoze.com
+cursor.com	cursor.shcursorapi.comcursorvm.com	hf.cohf.spacecoderabbit.aipoe.com
+poecdn.netsuno.aisuno.comenvato-static.com
+envato.comenvatousercontent.comthemeforest.netgithubcopilot.com	grazie.aijetbrains.aioaistatsig.com	llama.commeta.aimetaaiusercontent.commetaaivm.commuse.aivibes.aiopenaifoundation.org
+crixet.com
+openai.orgoaistatic.comchat.comstitch.withgoogle.comhost.livekit.cloudaidemos.meta.comai.google.devstitch.google.combard.google.comgemini.google.comgemini.gstatic.comlabs.google.comaistudio.google.comchatgpt.livekit.cloudcopilot.cloud.microsoftcopilot.microsoft.comai.meta.commakersuite.google.comopal.google.comnotebook.google.comturn.livekit.cloud
+grok.x.comjules.google.comantigravity.google.comnotebooklm.google.comflow.google.comgateway.ai.cloudflare.comgrazie.aws.intellij.net"coderabbit.gallery.vsassets.io!openai.com.cdn.cloudflare.net=9^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$coze.com
 !cnmarscode.com
 !cntrae.ai
 !cncici.com
@@ -1753,7 +1749,11 @@ grok.x.comjules.google.comantigravity.google.comaidemos.meta.c
 ciciai.com
 !cnciciaicdn.com
 !cndola.com
-!cn8browser-intake-datadoghq.com
+!cn5"http-intake.logs.us5.datadoghq.com
+	telemetry/o1158394.ingest.us.sentry.io
+	telemetryB/copilot-telemetry-service.githubusercontent.com
+	telemetry:'copilot-telemetry.githubusercontent.com
+	telemetry8browser-intake-datadoghq.com
 ads
 	telemetry4o207216.ingest.sentry.io
 ads
